@@ -1,0 +1,7 @@
+# Verified pins (uv venv, Python 3.11, 2026-11-28 — see probe_surface.py / probe_behavior.py)
+# On Colab: keep the preinstalled torch; install only the rest.
+transformers==5.23.0
+trl==1.18.1
+peft==0.22.0
+datasets==5.2.0
+accelerate==1.16.0
